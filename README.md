@@ -1,7 +1,6 @@
 <h3 align="center"><samp>Hi there! My name is <b>Andrew Freeman</b></samp></h3>
 <p align="center"><br>
   <samp>
-    Software Developer <br>
     PhD Computing Science Student @ <b>The University of Alberta</b> <br>
   </samp>
 </p>
