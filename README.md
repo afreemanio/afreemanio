@@ -2,7 +2,7 @@
 <p align="center"><br>
   <samp>
     Software Developer <br>
-    Master of Science in Computing Science Student @ <b>The University of Alberta</b> <br>
+    PhD Computing Science Student @ <b>The University of Alberta</b> <br>
   </samp>
 </p>
 <br>
